@@ -3,7 +3,7 @@ import SectionHeading from "./SectionHeading";
 import { GraduationCap, MapPin } from "lucide-react";
 
 const education = [
-  { degree: "B.Tech in Computer Science & Engineering", institution: "Lovely Professional University", location: "Punjab, India", period: "2023 – 2027", description: "Relevant coursework: Data Structures, Algorithms, DBMS, Operating Systems, Computer Networks, Web Development." },
+  { degree: "B.Tech in Computer Science & Engineering", institution: "Lovely Professional University", location: "Punjab, India", period: "2023 – 2027", description: "Scored 7.12 CGPA." },
   { degree: "Higher Secondary (XII)", institution: "ST. John’s Hr. Sec. School", location: "Madhya Pradesh, India", period: "2021 - 2022", description: "Science stream with Mathematics. Scored 74%." },
   { degree: "Secondary (X)", institution: "ST. John’s Hr. Sec. School", location: "Madhya Pradesh, India", period: "2019 - 2020", description: "Science stream with Mathematics. Scored 85%." },
 ];
